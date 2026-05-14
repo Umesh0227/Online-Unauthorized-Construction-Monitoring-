@@ -1,3 +1,8 @@
+# ─── Internal docs (contain sensitive info — never commit) ──
+GridWatch_Architecture_Context.txt
+GridWatch_Black_Book.txt
+GridWatch_Model_Integration_Guide.md
+
 # ─── OS ────────────────────────────────────────────
 .DS_Store
 Thumbs.db
