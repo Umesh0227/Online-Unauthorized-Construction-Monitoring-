@@ -1,0 +1,48 @@
+# ─── OS ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Node / npm ────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ─── Frontend build output ─────────────────────────
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# ─── Backend secrets ───────────────────────────────
+backend/.env
+backend/uploads/
+backend/src/uploads/
+
+# ─── Python / AI model ─────────────────────────────
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+ai-model/__pycache__/
+ai-model/scripts/__pycache__/
+ai-model/outputs/
+*.egg-info/
+
+# ─── AI model weights (large binary — use Git LFS or share separately) ──
+ai-model/models/*.pth
+ai-model/models/*.pt
+ai-model/models/*.h5
+ai-model/models/*.pkl
+
+# ─── Editor ────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.sw?
+
+# ─── Logs ──────────────────────────────────────────
+logs/
+*.log
